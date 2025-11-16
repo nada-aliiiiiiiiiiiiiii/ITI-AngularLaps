@@ -1,0 +1,10 @@
+<div *ngIf="student" class="card p-3 mt-3">
+  <h3>Student Details</h3>
+  <p><strong>ID:</strong> {{ student.id }}</p>
+  <p><strong>Name:</strong> {{ student.name }}</p>
+  <p><strong>Age:</strong> {{ student.age }}</p>
+</div>
+
+<div *ngIf="!student" class="alert alert-warning mt-3">
+  No student selected.
+</div>
